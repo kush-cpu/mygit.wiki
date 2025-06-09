@@ -99,7 +99,7 @@ Bridges the gap between C backend and Python frontend using:
 
 ## 📸 GUI Preview
 
-![GUI Screenshot](./public/placeholder.png)
+![GUI Screenshot](./public/placeholder.jpg)
 
 ---
 
@@ -121,6 +121,6 @@ This technical wiki is structured into the following documents:
 
 ## 📬 Contact / Feedback
 
-Open an [issue](https://github.com/YourUsername/your-vcs-repo-name/issues) or reach out directly if you want to collaborate, fork, or build on top of this system.
+Open an [issue](https://github.com/kush-cpu/mygit/issues) or reach out directly if you want to collaborate, fork, or build on top of this system.
 
 > ✨ Built as an engineering playground to decode version control from the ground up.
